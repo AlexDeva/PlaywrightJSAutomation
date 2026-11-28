@@ -1,0 +1,15 @@
+{
+  "name": "playwright-js-ui-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:saucedemo": "playwright test --project=saucedemo-chromium",
+    "test:playground": "playwright test --project=playground-chromium",
+    "test:ui": "playwright test --project=saucedemo-chromium --project=playground-chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
